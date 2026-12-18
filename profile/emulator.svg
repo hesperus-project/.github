@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+  <!-- Copyright (C) 2026 Hesperus contributors -->
+  <title id="title">Hesperus Emulator: the evening star on a processor</title>
+  <defs>
+    <radialGradient id="glow" cx="128" cy="128" r="47.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff4d6" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#ffd98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="46" fill="#1e1f22"/>
+  <path d="M92 20 V62 M92 236 V194 M20 92 H62 M236 92 H194 M128 20 V62 M128 236 V194 M20 128 H62 M236 128 H194 M164 20 V62 M164 236 V194 M20 164 H62 M236 164 H194" stroke="#c9ccd1" stroke-width="8" stroke-linecap="round"/>
+  <rect x="48" y="48" width="160" height="160" rx="14" fill="#4f5257" stroke="#c9ccd1" stroke-width="8"/>
+  <circle cx="128" cy="128" r="47.6" fill="url(#glow)"/>
+  <path d="M128 86 Q133.88 122.12 160.76 128 Q133.88 133.88 128 170 Q122.12 133.88 95.24 128 Q122.12 122.12 128 86 Z" fill="#fff8e7"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+  <!-- Copyright (C) 2026 Hesperus contributors -->
+  <title id="title">Hesperus Novem: the evening star seen through a nine-blade aperture</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="67.0" x2="0" y2="189.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1633"/>
+      <stop offset="0.55" stop-color="#2c2f6e"/>
+      <stop offset="0.82" stop-color="#9a4a6a"/>
+      <stop offset="1" stop-color="#f08a4b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="128.0" cy="128.0" r="47.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff4d6" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#ffd98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128.0" cy="128.0" r="126.0" fill="#1e1f22"/>
+  <path d="M128.00 67.00 L167.21 81.27 L188.07 117.41 L180.83 158.50 L148.86 185.32 L107.14 185.32 L75.17 158.50 L67.93 117.41 L88.79 81.27 Z" fill="url(#sky)"/>
+  <circle cx="128.0" cy="128.0" r="47.6" fill="url(#glow)"/>
+  <path d="M128.0 86.0 Q133.9 122.1 160.8 128.0 Q133.9 133.9 128.0 170.0 Q122.1 133.9 95.2 128.0 Q122.1 122.1 128.0 86.0 Z" fill="#fff8e7"/>
+  <g stroke="#1e1f22" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M128.00 67.00 L212.78 36.14 A125.0 125.0 0 0 1 251.99 112.13 L167.21 81.27 Z" fill="#64676c"/>
+    <path d="M167.21 81.27 L251.99 112.13 A125.0 125.0 0 0 1 233.18 195.54 L188.07 117.41 Z" fill="#4f5257"/>
+    <path d="M188.07 117.41 L233.18 195.54 A125.0 125.0 0 0 1 165.16 247.35 L180.83 158.50 Z" fill="#3d4044"/>
+    <path d="M180.83 158.50 L165.16 247.35 A125.0 125.0 0 0 1 79.75 243.31 L148.86 185.32 Z" fill="#64676c"/>
+    <path d="M148.86 185.32 L79.75 243.31 A125.0 125.0 0 0 1 16.92 185.32 L107.14 185.32 Z" fill="#4f5257"/>
+    <path d="M107.14 185.32 L16.92 185.32 A125.0 125.0 0 0 1 6.06 100.51 L75.17 158.50 Z" fill="#3d4044"/>
+    <path d="M75.17 158.50 L6.06 100.51 A125.0 125.0 0 0 1 52.26 28.56 L67.93 117.41 Z" fill="#64676c"/>
+    <path d="M67.93 117.41 L52.26 28.56 A125.0 125.0 0 0 1 133.90 3.14 L88.79 81.27 Z" fill="#4f5257"/>
+    <path d="M88.79 81.27 L133.90 3.14 A125.0 125.0 0 0 1 212.78 36.14 L128.00 67.00 Z" fill="#3d4044"/>
+  </g>
+</svg>
